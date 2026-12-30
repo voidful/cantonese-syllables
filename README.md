@@ -2,6 +2,8 @@
 
 Scrape cantonese syllables from CUHK [Multi-function Chinese Character Database](http://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/)
 
+Use the [bundled data](data) to look up a character with several readings. For each reading, look up the matching sound and confirm the character is present. Preserve tone numbers when comparing results. See the [Ruby implementation](lib) and [specifications](spec).
+
 ## Usage
 
 Use the file [characters.json](data/characters.json) or [sounds.json](data/sounds.json).
